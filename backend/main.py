@@ -7,6 +7,11 @@ from pydantic import BaseModel
 import os
 import time
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 # DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://admin:admin123@db:5432/learning_platform")
 
